@@ -1142,6 +1142,7 @@ fn generate_target_rules<'a>(
             buildscript,
             config,
             manifest_dir_subtarget,
+            index,
             tgt,
             &compatible_platforms,
             collision_info,
