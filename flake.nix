@@ -19,7 +19,7 @@
         # records the exact revision.
         packages.reindeer = pkgs.rustPlatform.buildRustPackage {
           pname = "reindeer";
-          version = "2026.10.28.00-zentria";
+          version = "2026.11.29.00-zentria";
 
           src = pkgs.lib.cleanSource ./.;
           cargoLock = {
